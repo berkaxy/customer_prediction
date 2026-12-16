@@ -1,0 +1,12 @@
+flowchart LR
+    CSV["Kaggle CSV"] -->|load_data.py| C
+    subgraph DB["PostgreSQL 18 in Docker (customer_db)"]
+        C[(customers)]
+        P[(predictions)]
+        R[(model_results)]
+    end
+    C -->|"SELECT"| T["train.py<br/>Logistic Regression"]
+    T -->|"INSERT"| P
+    T -->|"INSERT"| R
+    P --> PG["pgAdmin<br/>(show_results.sql)"]
+    R --> PG
