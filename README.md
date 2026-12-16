@@ -1,4 +1,4 @@
-# Müşteri Kaybı Tahmini (PostgreSQL + Makine Öğrenmesi)
+# Customer Loss Prediction (PostgreSQL + Machine Learning)
 
 Bir telekom şirketinin hangi müşterilerinin aboneliğini bırakacağını tahmin eder.
 Veri PostgreSQL'de tutulur, model veriyi SQL ile okur ve tahminler tekrar veritabanına yazılır.
